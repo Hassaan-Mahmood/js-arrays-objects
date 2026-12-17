@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arrays and Objects Practice</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+<h1>Arrays &amp; Objects</h1>
+<p>Real data with objects inside arrays: a student profile, a product list you can search and edit, and an array-methods playground.</p>
+</header>
+<main>
+
+<section class="card"><h2>Student Profile Object</h2>
+<pre>const student = {
+  name: "Hassaan",
+  age: 22,
+  city: "Karachi",
+  course: "Web Development",
+  marks: [85, 78, 92, 88, 76]
+};</pre>
+<div class="output" id="student-output" aria-live="polite"></div></section>
+
+<section class="card wide"><h2>Products (Array of Objects)</h2>
+<label for="product-search">Search products</label>
+<input id="product-search" type="search" placeholder="Try mouse, keyboard, monitor...">
+<div id="product-list"></div>
+<div class="output" id="product-total" aria-live="polite"></div></section>
+
+<section class="card"><h2>Add a Product</h2>
+<label for="new-name">Product name</label><input id="new-name" type="text" placeholder="e.g. Webcam">
+<label for="new-price">Price (Rs)</label><input id="new-price" type="number" min="0" placeholder="e.g. 6500">
+<button id="add-btn" type="button">Add product</button>
+<div class="output" id="add-output" aria-live="polite">New products appear in the list above.</div></section>
+
+<section class="card"><h2>Array Methods Playground</h2>
+<p>Working array: <strong id="methods-array"></strong></p>
+<label for="method-value">Value for push / indexOf / includes</label>
+<input id="method-value" type="text" value="Mango">
+<div>
+<button type="button" data-method="push">push()</button>
+<button type="button" data-method="pop">pop()</button>
+<button type="button" data-method="splice">splice()</button>
+<button type="button" data-method="indexOf">indexOf()</button>
+<button type="button" data-method="includes">includes()</button>
+<button type="button" data-method="join">join()</button>
+</div>
+<div class="output" id="methods-output" aria-live="polite">Pick a method to see before and after.</div></section>
+
+</main>
+<footer><p>Built with HTML, CSS, and JavaScript.</p></footer>
+</body>
+</html>
